@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Happy New Year</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="card">
+        <div class="fireworks" aria-hidden="true">
+            <!-- decorative sparks -->
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+            <div class="spark"></div>
+        </div>
+
+        <h1>Happy New Year 2026!</h1>
+        <p class="lead">Wishing you love, laughter, and a year full of wonderful moments.</p>
+
+        <!-- visual art (simple SVG) -->
+        <svg width="100%" height="220" viewBox="0 0 900 220" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <defs>
+                <linearGradient id="g1" x1="0" x2="1">
+                    <stop offset="0" stop-color="#ffd166"/>
+                    <stop offset="1" stop-color="#ff6b6b"/>
+                </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="900" height="220" rx="12" fill="rgba(255,255,255,0.02)"/>
+            <text x="50%" y="55%" text-anchor="middle" font-size="48" font-weight="700" fill="url(#g1)">✨ Happy New Year ✨</text>
+            <g fill="#fff" opacity="0.9">
+                <circle cx="110" cy="40" r="3"/>
+                <circle cx="780" cy="30" r="3"/>
+                <circle cx="600" cy="80" r="2.2"/>
+            </g>
+        </svg>
+
+        <div style="margin-top:18px">
+            <button class="btn" id="openBtn">Open this for you ❤️</button>
+            <div class="sub">Tip: send the file or host it to share the link</div>
+        </div>
+
+        <footer>Made with ♥ — click the button for a little surprise.</footer>
+    </div>
+
+    <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="note">
+            <h2>Happy New Year, my love!</h2>
+            <p style="margin:8px 0 0">May the coming year bring you joy, success, and all the warm moments we share together. I'm so glad to have you in my life.</p>
+            <button class="close" id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
